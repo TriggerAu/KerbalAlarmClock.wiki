@@ -1,3 +1,6 @@
+Version 2.7.6.1		-	KSP Version: 0.23.5
+- Reversed changed of Images to TGA - Back to PNGs (Issue #33)
+
 Version 2.7.6.0		-	KSP Version: 0.23.5
 - Change ability to Jump to Asteroid to be an Option - default is disabled (Issue #37)
 - Fixed issue with Time Margin Entry and putting in large numbers (Issue #36)
