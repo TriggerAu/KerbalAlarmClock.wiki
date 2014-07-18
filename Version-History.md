@@ -1,3 +1,7 @@
+Version 2.7.7.0		-	KSP Version: 0.24.0
+- Compiled against 0.24 binaries
+- 4th attempt at texture blurring (Issue #33)
+
 Version 2.7.6.1		-	KSP Version: 0.23.5
 - Reversed changed of Images to TGA - Back to PNGs (Issue #33)
 
