@@ -1,3 +1,6 @@
+Version 2.7.8.2		-	KSP Version: 0.24.2
+- Fixed issue with inputlocks not coming off sometimes (Fixes #48)
+
 Version 2.7.8.1		-	KSP Version: 0.24.2
 - Fixed bug with Add alarm types ("!=" != "==") (Issue #47)
 
