@@ -1,3 +1,35 @@
+Version 3.1.2.0		-	KSP Version: 0.90
+- Updated default button state for app button (Issue #97)
+- Fixed issue with "date" alarms not using epoch (Issue #96)
+- Added feature to detect Ap/Pe when choosing Apsis alarms (Issue #95)
+- Fixed Toolbar code to use relative paths (Issue #94)
+
+Version 3.1.1.0		-	KSP Version: 0.90
+- Fixed issue with Contract alarms disappearing on scene change (Issue #92)
+- Added feature to swap the child windows to the left side if the KAC is near the right screen edge (Issue #94)
+
+Version 3.1.0.0		-	KSP Version: 0.90
+- Added option so when you hit the throttle cutoff ("X" by default) it will also kill warp (Issue #85)
+- Added "No Action" Action options (Issue #80)
+- Added functionality to change calendar to RSS cal (Issue #53)
+- Added extra message for career mode when AP/PE points are not targettable (Issue #83)
+- Added warning to Transfer values for RSS loaded games (Issue #18)
+- Closed bug with Asteroid Closest Distance crash (Issue #54)
+- Confirmed code requirement for closest Distance and landed craft (Issue #73)
+- Closed request re "Focus"ing vessels in TS - no API exists (Issue #32)
+- Replaced all the Time objects with new KSPDateTime and KSPTimeSpan classes (Issue #74)
+- Added AVC .version file (Issue #88)
+- Restructured Zip to better suit CKAN (Issue #87)
+- Updated Toolbar wrapper
+- Updated manual pages
+
+Version 3.0.6.0		-	KSP Version: 0.90
+- Recompiled for 0.90
+- Couple of code changes for 0.90 changes
+- Added Delete Confirmation optional Dialog (Issue #82)
+- Adjusted Top Clamp value to be off screen slightly (Issue #79)
+- Changed KACBackup savenames to start with z so they go to the bottom of the list
+
 Version 3.0.5.0		-	KSP Version: 0.25.0
 - Added extra warp rate calcs for non standard values (Issue #71)
 - Added slider to configure weighting of transition periods
