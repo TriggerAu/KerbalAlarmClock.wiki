@@ -1,3 +1,35 @@
+Version 3.2.4.0		-	KSP Version: 0.90
+- Fixed duplicate alarms with Auto and WarpTo (Issue #124)
+- Fixed log message with missing image (Issue #121)
+- Enabled KAC in Editor Scenes (Issue #120)
+- Fixed issue woth Alarm clock opening on every scene (Issue #118)
+- Added option to limit Warp rate for WarpTo Alarms (Issue #117)
+- Fixed placement issue with Minimized mode (Issue #116)
+- Fixed missing confirmation on delete on minimized window (Issue #115)
+
+
+Version 3.2.3.0		-	KSP Version: 0.90
+- Changed WarpTo buttons to only respond to left-click (Issue #112)
+- Added Confirmation option to WarpTo Buttons (Issue #111)
+- Fixed bug in Launch Rendezvous code for non Equatorial landing positions (Issue #110)
+- Added Filter to this Vessel option for alarms list (Issue #108)
+- Added Date of Alarm to editing window (Issue #107)
+- Added option to display child windows below main window, not just to the side (Issue #106)
+
+Version 3.2.2.0		-	KSP Version: 0.90
+- Changed fix for Contracts going missing to use a gameevent (Issue #92 again)
+- Changed orbit render stuff in TS so it is more specific (Issue #104)
+- Added Margin options for WarpTo Alarms (Issue #105)
+
+Version 3.2.1.0		-	KSP Version: 0.90
+- Added check to not display WarpTo when vessel is landed
+
+Version 3.2.0.0		-	KSP Version: 0.90
+- Added Window Width Resizing via Mouse (Issue #102)
+- Added WarpToNode Feature for MapView (Issue #98)
+- Made Warp Kill via X the default behaviour (Issue #101)
+- Added some code to fix Control Layout Errors (Issue #99)
+
 Version 3.1.2.0		-	KSP Version: 0.90
 - Updated default button state for app button (Issue #97)
 - Fixed issue with "date" alarms not using epoch (Issue #96)
