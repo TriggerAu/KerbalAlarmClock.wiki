@@ -1,3 +1,21 @@
+Version 3.3.2.1		-	KSP Version: 1.0.2
+- Added KER Wrapper/Integration to provide BurnTime based margins (Issue #14)
+- Fixed issue with editing Automatic ManNode Margins (Issue #135)
+- Merged Fix re GUISkin and other plugins from mjn33 (Issue #133)
+- Merged typo fix from Dennovin (Issue #119)
+- (.1 because ) Missed an if statement
+
+Version 3.3.1.1		-	KSP Version: 1.0.2
+- Change to version file for CKAN and patch levels
+
+Version 3.3.1.0		-	KSP Version: 1.0
+- Changed .version values to cater to CKAN and patch releases (Issue #129)
+- Updated some code around visibility of windows to fix scene changes (Issue #130)
+- Added separate values for VAB,SPH for visibility
+
+Version 3.3.0.1		-	KSP Version: 1.0
+- KerbalStuff Release Issue - no code changes
+
 Version 3.3.0.0		-	KSP Version: 1.0
 - Recompiled for 1.0
 - Code changes for launcher and Armosphere changes
