@@ -1,3 +1,7 @@
+Version 3.6.1.0		-	KSP Version: 1.1.0
+- Merged fork by jslater89 for conversion
+- Added code to handle HideUI
+
 Version 3.5.0.0		-	KSP Version: 1.0.5
 - Fixed issue with dropdown pages and alignment
 - Fixed issue with settings bleed (Issue #152)
